@@ -1,0 +1,142 @@
+company,ticker,source
+3i,III.L,FTSE 100
+Aberdeen Group,ABDN.L,FTSE 100
+Admiral Group,ADM.L,FTSE 100
+Airtel Africa,AAF.L,FTSE 100
+Alliance Witan,ALW.L,FTSE 100
+Anglo American plc,AAL.L,FTSE 100
+Antofagasta plc,ANTO.L,FTSE 100
+Associated British Foods,ABF.L,FTSE 100
+AstraZeneca,AZN.L,FTSE 100
+Autotrader Group,AUTO.L,FTSE 100
+Aviva,AV.L,FTSE 100
+Babcock International,BAB.L,FTSE 100
+BAE Systems,BA.L,FTSE 100
+Balfour Beatty,BBY.L,FTSE 100
+Barclays,BARC.L,FTSE 100
+Barratt Redrow,BTRW.L,FTSE 100
+BP,BP.L,FTSE 100
+British American Tobacco,BATS.L,FTSE 100
+British Land,BLND.L,FTSE 100
+BT Group,BT-A.L,FTSE 100
+Bunzl,BNZL.L,FTSE 100
+Burberry Group,BRBY.L,FTSE 100
+Centrica,CNA.L,FTSE 100
+Coca-Cola Europacific Partners,CCEP.L,FTSE 100
+Coca-Cola HBC,CCH.L,FTSE 100
+Compass Group,CPG.L,FTSE 100
+Computacenter,CCC.L,FTSE 100
+Convatec,CTEC.L,FTSE 100
+Croda International,CRDA.L,FTSE 100
+DCC Energy,DCC.L,FTSE 100
+Diageo,DGE.L,FTSE 100
+Diploma,DPLM.L,FTSE 100
+EasyJet,EZJ.L,FTSE 100
+Endeavour Mining,EDV.L,FTSE 100
+Experian,EXPN.L,FTSE 100
+F & C Investment Trust,FCIT.L,FTSE 100
+Fresnillo plc,FRES.L,FTSE 100
+Games Workshop,GAW.L,FTSE 100
+Glencore,GLEN.L,FTSE 100
+GSK plc,GSK.L,FTSE 100
+Haleon,HLN.L,FTSE 100
+Halma plc,HLMA.L,FTSE 100
+Hiscox,HSX.L,FTSE 100
+Howdens Joinery,HWDN.L,FTSE 100
+HSBC,HSBA.L,FTSE 100
+ICG,ICG.L,FTSE 100
+IG Group,IGG.L,FTSE 100
+IHG Hotels & Resorts,IHG.L,FTSE 100
+IMI,IMI.L,FTSE 100
+Imperial Brands,IMB.L,FTSE 100
+Informa,INF.L,FTSE 100
+International Airlines Group,IAG.L,FTSE 100
+Intertek,ITRK.L,FTSE 100
+Investec,INVP.L,FTSE 100
+Ithaca Energy,ITH.L,FTSE 100
+JD Sports,JD.L,FTSE 100
+Lion Finance Group,BGEO.L,FTSE 100
+Kingfisher plc,KGF.L,FTSE 100
+Land Securities,LAND.L,FTSE 100
+Legal & General,LGEN.L,FTSE 100
+Lloyds Banking Group,LLOY.L,FTSE 100
+LondonMetric Property,LMP.L,FTSE 100
+London Stock Exchange Group,LSEG.L,FTSE 100
+M&G,MNG.L,FTSE 100
+Marks & Spencer,MKS.L,FTSE 100
+Melrose Industries,MRO.L,FTSE 100
+Metlen Energy & Metals,MTLN.L,FTSE 100
+National Grid plc,NG.L,FTSE 100
+NatWest Group,NWG.L,FTSE 100
+Next plc,NXT.L,FTSE 100
+Pearson plc,PSON.L,FTSE 100
+Pershing Square Holdings,PSH.L,FTSE 100
+Polar Capital Technology Trust,PCT.L,FTSE 100
+Prudential plc,PRU.L,FTSE 100
+Reckitt,RKT.L,FTSE 100
+RELX,REL.L,FTSE 100
+Rentokil Initial,RTO.L,FTSE 100
+Rio Tinto,RIO.L,FTSE 100
+Rolls-Royce Holdings,RR.L,FTSE 100
+Sage Group,SGE.L,FTSE 100
+Sainsbury's,SBRY.L,FTSE 100
+Scottish Mortgage Investment Trust,SMT.L,FTSE 100
+Segro,SGRO.L,FTSE 100
+Severn Trent,SVT.L,FTSE 100
+Shell plc,SHEL.L,FTSE 100
+Smiths Group,SMIN.L,FTSE 100
+Smith & Nephew,SN.L,FTSE 100
+Spirax Group,SPX.L,FTSE 100
+SSE plc,SSE.L,FTSE 100
+Standard Chartered,STAN.L,FTSE 100
+Standard Life,SDLF.L,FTSE 100
+St. James's Place,STJ.L,FTSE 100
+Tesco,TSCO.L,FTSE 100
+Tritax Big Box REIT,BBOX.L,FTSE 100
+Unilever,ULVR.L,FTSE 100
+United Utilities,UU.L,FTSE 100
+Vodafone Group,VOD.L,FTSE 100
+Weir,WEIR.L,FTSE 100
+Whitbread,WTB.L,FTSE 100
+WPP,WPP.L,FTSE 100
+BMW,BMW.DE,My list
+Toyota,7203.T,My list
+Ferrari,RACE.MI,My list
+Pirelli,PIRC.MI,My list
+BYD,1211.HK,My list
+Kia,000270.KS,My list
+Dauch,DCH,My list
+Michelin,ML.PA,My list
+Aston Martin,AML.L,My list
+Tofas,TOASO.IS,My list
+General Motors,GM,My list
+Apple,AAPL,US starter list
+Microsoft,MSFT,US starter list
+Texas Instruments,TXN,US starter list
+Adobe,ADBE,US starter list
+Johnson & Johnson,JNJ,US starter list
+UnitedHealth,UNH,US starter list
+Eli Lilly,LLY,US starter list
+Merck,MRK,US starter list
+Procter & Gamble,PG,US starter list
+Coca-Cola,KO,US starter list
+PepsiCo,PEP,US starter list
+Walmart,WMT,US starter list
+Costco,COST,US starter list
+Home Depot,HD,US starter list
+McDonald's,MCD,US starter list
+Nike,NKE,US starter list
+Exxon Mobil,XOM,US starter list
+Chevron,CVX,US starter list
+Caterpillar,CAT,US starter list
+Waste Management,WM,US starter list
+Union Pacific,UNP,US starter list
+Deere,DE,US starter list
+NextEra Energy,NEE,US starter list
+Duke Energy,DUK,US starter list
+Linde,LIN,US starter list
+Verizon,VZ,US starter list
+Walt Disney,DIS,US starter list
+JPMorgan Chase,JPM,US starter list
+Visa,V,US starter list
+Prologis,PLD,US starter list
