@@ -1,142 +1,142 @@
-ticker,Trading currency,Accounts currency,Share price,Shares (m),Market value (bn),"EPS, latest year","P/E, latest year (x)",P/B (x),EV/EBITDA (x),FCF yield (%),Dividend yield (%),Yahoo's own P/E (x),company_name,sector,industry,pulled_on
-III.L,GBP,GBP,28.14,1011.8,28.5,5.23,5.4,0.92,,3.5,3.2,7.9267607,3i Group Ord,Financial Services,Asset Management,2026-11-28
-ABDN.L,GBP,GBP,2.24,1790.9,4.0,0.22,10.3,0.78,,10.1,6.5,10.647619,Aberdeen Group Plc,Financial Services,Asset Management,2026-11-28
-ADM.L,GBP,GBP,39.26,299.8,11.8,2.48,15.8,8.15,,3.1,4.1,18.009172,Admiral Group plc,Financial Services,Insurance - Property & Casualty,2026-11-28
-AAF.L,GBP,USD,2.78,3612.2,,0.19,,,,,2.0,18.519999,Airtel Africa Plc,Communication Services,Telecom Services,2026-11-28
-ALW.L,GBP,GBP,13.29,361.8,4.8,0.62,21.4,0.94,,1.3,2.2,18.78948,Alliance Witan Ord,,,2026-11-28
-AAL.L,GBP,USD,33.33,1071.5,,-3.49,,,,,0.9,,Anglo American plc,Basic Materials,Other Industrial Metals & Mining,2026-11-28
-ANTO.L,GBP,USD,27.07,985.9,,1.35,,,,,2.2,21.656,Antofagasta plc,Basic Materials,Copper,2026-11-28
-ABF.L,GBP,GBP,20.17,699.6,14.1,1.33,15.2,1.22,,8.8,3.1,15.280302,Associated British Foods plc,Consumer Defensive,Packaged Foods,2026-11-28
-AZN.L,GBP,USD,139.64,1550.9,,6.59,,,,,1.7,26.198875,AstraZeneca PLC,Healthcare,Drug Manufacturers - General,2026-11-28
-AUTO.L,GBP,GBP,5.47,757.7,4.1,0.39,14.1,10.18,10.3,7.1,2.1,15.622857,Autotrader Group plc,Communication Services,Internet Content & Information,2026-11-28
-AV.L,GBP,GBP,7.47,2991.1,22.4,0.26,29.1,2.09,,-12.3,5.4,43.964706,Aviva plc,Financial Services,Insurance - Diversified,2026-11-28
-BAB.L,GBP,GBP,10.91,486.1,5.3,0.43,25.1,8.64,11.3,4.6,0.9,27.275,Babcock International Group PLC,Industrials,Engineering & Construction,2026-11-28
-BA.L,GBP,GBP,19.29,2922.3,56.4,0.71,27.3,4.78,14.2,4.1,2.0,27.557144,BAE Systems plc,Industrials,Aerospace & Defense,2026-11-28
-BBY.L,GBP,GBP,9.0,465.0,4.2,0.57,15.9,3.66,,14.5,1.6,17.307693,Balfour Beatty plc,Industrials,Engineering & Construction,2026-11-28
-BARC.L,GBP,GBP,4.11,13262.2,54.5,0.47,8.8,0.7,,31.0,2.8,8.221,Barclays PLC,Financial Services,Banks - Diversified,2026-11-28
-BTRW.L,GBP,GBP,3.11,1348.3,4.2,0.18,17.2,0.54,,10.1,1.9,18.282352,Barratt Redrow plc,Consumer Cyclical,Residential Construction,2026-11-28
-BP.L,GBP,USD,5.52,15453.9,,0.0,,,,,4.6,22.064,BP p.l.c.,Energy,Oil & Gas Integrated,2026-11-28
-BATS.L,GBP,GBP,45.99,2146.8,98.7,3.58,12.9,2.06,9.2,5.7,5.3,15.804124,British American Tobacco p.l.c.,Consumer Defensive,Tobacco,2026-11-28
-BLND.L,GBP,GBP,4.41,1025.2,4.5,0.44,9.9,0.76,12.8,4.1,5.2,8.812,British Land Company PLC,Real Estate,REIT - Diversified,2026-11-28
-BT-A.L,GBP,GBP,2.04,9853.6,20.1,0.11,18.6,1.6,5.1,9.3,4.1,15.676925,BT Group plc,Communication Services,Telecom Services,2026-11-28
-BNZL.L,GBP,GBP,29.58,311.3,9.2,1.48,20.1,3.3,9.0,9.1,2.5,19.589403,Bunzl plc,Industrials,Specialty Business Services,2026-11-28
-BRBY.L,GBP,GBP,11.84,357.7,4.2,0.06,201.7,4.5,8.4,,0.0,78.933334,Burberry Group plc,Consumer Cyclical,Luxury Goods,2026-11-28
-CNA.L,GBP,GBP,1.49,4529.2,6.7,-0.02,-93.6,2.18,,2.1,3.8,9.92,Centrica plc,Utilities,Utilities - Independent Power Producers,2026-11-28
-CCEP.L,GBP,EUR,89.55,438.5,,4.43,,,,,2.1,23.199484,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28
-CCH.L,GBP,EUR,43.02,385.5,,2.44,,,,,2.3,18.07563,Coca-Cola HBC AG,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28
-CPG.L,USD,USD,36.29,1700.3,61.7,1.1,33.0,8.06,16.0,4.0,1.8,27.492424,Compass Group PLC,Consumer Cyclical,Restaurants,2026-11-28
-CCC.L,GBP,GBP,43.5,104.9,4.6,1.46,29.7,5.08,,5.6,1.8,22.42268,Computacenter plc,Technology,Information Technology Services,2026-11-28
-CTEC.L,GBP,USD,2.76,1905.3,,0.09,,,,,2.0,55.12,Convatec Group PLC,Healthcare,Medical Instruments & Supplies,2026-11-28
-CRDA.L,GBP,GBP,38.61,139.4,5.4,0.44,86.8,2.46,22.7,3.1,2.9,67.73685,Croda International Plc,Basic Materials,Specialty Chemicals,2026-11-28
-DCC.L,GBP,GBP,64.75,85.5,5.5,0.16,414.3,2.45,7.7,8.4,2.3,18.188202,DCC Energy plc,Energy,Oil & Gas Refining & Marketing,2026-11-28
-DGE.L,GBP,USD,19.37,2227.6,,0.78,,,,,2.0,33.396553,Diageo plc,Consumer Defensive,Beverages - Wineries & Distilleries,2026-11-28
-DPLM.L,GBP,GBP,66.7,134.1,8.9,1.38,48.4,9.04,25.2,2.8,0.9,34.921467,Diploma PLC,Industrials,Industrial Distribution,2026-11-28
-EZJ.L,GBP,GBP,6.9,747.5,5.2,0.66,10.4,1.47,3.6,12.1,1.9,12.777778,easyJet plc,Industrials,Airlines,2026-11-28
-EDV.L,GBP,USD,34.24,240.6,,2.82,,,,,4.0,12.77612,Endeavour Mining plc,Basic Materials,Gold,2026-11-28
-EXPN.L,GBP,USD,30.89,876.1,,1.71,,,,,1.7,24.132812,Experian plc,Industrials,Consulting Services,2026-11-28
-FCIT.L,GBP,GBP,3.29,1849.1,6.1,0.36,9.2,0.99,,1.0,1.3,4.3342104,F&C Investment Trust Ord,,,2026-11-28
-FRES.L,GBP,USD,22.95,736.9,,1.88,,,,,4.9,9.935065,Fresnillo plc,Basic Materials,Other Precious Metals & Mining,2026-11-28
-GAW.L,GBP,GBP,162.0,33.1,5.4,6.23,26.0,15.99,,4.1,3.5,26.00321,Games Workshop Group PLC,Consumer Cyclical,Leisure,2026-11-28
-GLEN.L,GBP,USD,4.66,11689.4,,0.03,,,,,2.7,13.701471,Glencore plc,Basic Materials,Other Industrial Metals & Mining,2026-11-28
-GSK.L,GBP,GBP,19.43,4031.0,78.3,1.42,13.7,4.78,8.8,6.1,3.6,18.154203,GSK plc,Healthcare,Drug Manufacturers - General,2026-11-28
-HLN.L,GBP,GBP,3.58,8755.5,31.3,0.19,18.8,1.91,13.5,7.1,2.0,19.877775,Haleon plc,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-28
-HLMA.L,GBP,GBP,34.44,377.7,13.0,0.99,34.9,6.0,20.8,3.1,0.7,32.186913,Halma plc,Industrials,Conglomerates,2026-11-28
-HSX.L,GBP,USD,19.68,313.8,,1.93,,,,,2.0,13.957447,Hiscox Ltd,Financial Services,Insurance - Property & Casualty,2026-11-28
-HWDN.L,GBP,GBP,8.24,540.6,4.5,0.5,16.7,3.74,,7.4,2.7,16.82653,Howden Joinery Group Plc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-28
-HSBA.L,GBP,USD,12.69,17081.6,,1.24,,,,,4.4,11.129826,HSBC Holdings plc,Financial Services,Banks - Diversified,2026-11-28
-ICG.L,GBP,GBP,18.38,270.6,5.0,1.77,10.4,1.84,,16.9,4.7,12.853147,ICG plc,Financial Services,Asset Management,2026-11-28
-IGG.L,GBP,GBP,9.8,329.6,3.2,1.15,8.5,1.75,,15.0,4.3,9.333334,IG Group Holdings plc,Financial Services,Capital Markets,2026-11-28
-IHG.L,USD,USD,175.25,145.0,25.4,5.23,33.5,-9.27,20.1,3.2,1.1,37.85097,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,2026-11-28
-IMI.L,GBP,GBP,28.24,230.4,6.5,1.34,21.0,5.87,12.4,4.9,1.2,20.764706,IMI plc,Industrials,Specialty Industrial Machinery,2026-11-28
-IMB.L,GBP,GBP,34.95,743.9,26.0,2.78,12.6,5.39,7.8,12.2,4.7,14.502074,Imperial Brands PLC,Consumer Defensive,Tobacco,2026-11-28
-INF.L,GBP,GBP,8.57,1358.6,11.6,0.01,1058.5,2.06,26.9,6.6,2.6,50.411762,Informa plc,Communication Services,Publishing,2026-11-28
-IAG.L,GBP,EUR,4.45,4320.8,,0.77,,,,,0.9,7.9428573,International Consolidated Airlines Group S.A.,Industrials,Airlines,2026-11-28
-ITRK.L,GBP,GBP,59.0,153.5,9.1,2.24,26.4,8.36,13.5,4.3,1.8,28.780489,Intertek Group plc,Industrials,Specialty Business Services,2026-11-28
-INVP.L,GBP,GBP,5.66,626.6,3.5,1.05,5.4,0.58,,-10.5,6.8,7.2500005,Investec Group,Financial Services,Capital Markets,2026-11-28
-ITH.L,GBP,USD,2.37,1650.6,,-0.05,,,,,8.6,19.75,Ithaca Energy plc,Energy,Oil & Gas E&P,2026-11-28
-JD.L,GBP,GBP,0.87,4666.8,4.0,0.09,9.3,1.35,,23.6,1.5,7.8854547,JD Sports Fashion Plc,Consumer Cyclical,Apparel Retail,2026-11-28
-BGEO.L,GBP,GEL,121.8,42.9,,50.35,,,,,2.6,7.7629066,Lion Finance Group PLC,Financial Services,Banks - Regional,2026-11-28
-KGF.L,GBP,GBP,3.75,1608.7,6.0,0.15,24.6,0.98,,17.1,3.3,20.849998,Kingfisher plc,Consumer Cyclical,Home Improvement Retail,2026-11-28
-LAND.L,GBP,GBP,6.88,828.5,5.7,0.41,16.6,0.87,21.1,1.2,6.0,10.431818,Land Securities Group Plc,Real Estate,REIT - Diversified,2026-11-28
-LGEN.L,GBP,GBP,2.99,5295.7,15.8,0.11,27.7,6.94,,28.4,7.3,27.19091,Legal & General Group Plc,Financial Services,Asset Management,2026-11-28
-LLOY.L,GBP,GBP,0.97,56854.4,55.2,0.07,13.2,1.16,,-1.1,4.1,9.709999,Lloyds Banking Group plc,Financial Services,Banks - Regional,2026-11-28
-LMP.L,GBP,GBP,1.87,2439.0,4.6,0.12,15.4,0.97,17.1,7.4,5.1,14.376924,LondonMetric Property Plc,Real Estate,REIT - Industrial,2026-11-28
-LSEG.L,GBP,GBP,104.7,477.3,50.0,2.62,40.0,2.53,12.9,3.4,1.5,37.66187,London Stock Exchange Group plc,Financial Services,Financial Data & Stock Exchanges,2026-11-28
-MNG.L,GBP,GBP,3.17,2382.5,7.6,0.13,25.0,2.41,,10.3,6.5,,M&G plc,Financial Services,Asset Management,2026-11-28
-MKS.L,GBP,GBP,4.37,2069.1,9.0,0.13,34.8,2.96,7.1,6.1,1.0,0.343239,Marks and Spencer Group plc,Consumer Cyclical,Department Stores,2026-11-28
-MRO.L,GBP,GBP,4.99,1246.1,6.2,0.3,16.8,2.2,7.7,1.9,1.5,38.384617,Melrose Industries PLC,Industrials,Specialty Industrial Machinery,2026-11-28
-MTLN.L,EUR,EUR,41.3,142.1,5.9,2.21,18.7,1.95,12.2,-4.1,2.4,16.586346,Metlen Energy & Metals PLC,Utilities,Utilities - Diversified,2026-11-28
-NG.L,GBP,GBP,12.57,5027.0,63.2,0.64,19.5,1.61,13.5,-4.3,3.9,15.71875,National Grid plc,Utilities,Utilities - Regulated Electric,2026-11-28
-NWG.L,GBP,GBP,6.0,7890.2,47.3,0.69,8.6,1.11,,12.2,5.8,8.108108,NatWest Group plc,Financial Services,Banks - Regional,2026-11-28
-NXT.L,GBP,GBP,158.65,114.2,18.1,7.78,20.4,10.89,11.6,5.9,4.0,20.184477,NEXT plc,Consumer Cyclical,Apparel Retail,2026-11-28
-PSON.L,GBP,GBP,13.23,601.1,8.0,0.56,23.7,2.18,7.8,6.6,1.9,26.46,Pearson plc,Communication Services,Publishing,2026-11-28
-PSH.L,GBP,USD,39.34,174.3,,14.49,,,,,1.4,,"Pershing Square Holdings, Ltd.",Financial Services,Asset Management,2026-11-28
-PCT.L,GBP,GBP,5.35,1099.1,5.9,3.41,1.6,0.8,,10.9,,1.6212121,Polar Capital Technology Ord,,,2026-11-28
-PRU.L,GBP,USD,9.73,2433.2,,1.63,,,,,2.1,9.093457,Prudential plc,Financial Services,Insurance - Life,2026-11-28
-RKT.L,GBP,GBP,57.68,632.9,36.5,5.03,11.5,4.71,9.0,4.6,8.0,12.903804,Reckitt Benckiser Group plc,Consumer Defensive,Household & Personal Products,2026-11-28
-REL.L,GBP,GBP,31.0,1733.4,53.7,1.19,26.0,22.71,16.5,4.3,2.2,24.8,RELX PLC,Industrials,Specialty Business Services,2026-11-28
-RTO.L,GBP,USD,3.85,2507.9,,0.19,,,,,2.4,42.72222,Rentokil Initial plc,Industrials,Specialty Business Services,2026-11-28
-RIO.L,GBP,USD,58.0,1254.7,,7.94,,,,,6.0,10.545455,Rio Tinto Group,Basic Materials,Other Industrial Metals & Mining,2026-11-28
-RR.L,GBP,GBP,13.1,8169.7,107.0,0.71,18.3,39.26,13.2,3.3,0.8,36.38889,Rolls-Royce Holdings plc,Industrials,Aerospace & Defense,2026-11-28
-SGE.L,GBP,GBP,11.7,900.6,10.5,0.41,28.6,14.63,18.5,4.5,1.9,27.209301,The Sage Group plc,Technology,Software - Application,2026-11-28
-SBRY.L,GBP,GBP,3.41,2171.1,7.4,0.18,18.8,1.2,,12.5,4.0,17.936842,J Sainsbury plc,Consumer Defensive,Grocery Stores,2026-11-28
-SMT.L,GBP,GBP,14.6,1029.7,15.0,3.01,4.8,1.09,,-0.5,0.3,3.3106577,Scottish Mortgage Ord,,,2026-11-28
-SGRO.L,GBP,GBP,9.19,1353.0,12.4,0.41,22.6,1.01,27.1,3.0,3.4,41.754543,SEGRO Plc,Real Estate,REIT - Industrial,2026-11-28
-SVT.L,GBP,GBP,32.68,302.1,9.9,1.23,26.6,5.36,14.1,-6.9,3.9,26.569105,Severn Trent PLC,Utilities,Utilities - Regulated Water,2026-11-28
-SHEL.L,GBP,USD,36.43,5632.7,,3.17,,,,,3.2,8.472093,Shell plc,Energy,Oil & Gas Integrated,2026-11-28
-SMIN.L,GBP,GBP,25.87,269.1,7.0,7.32,3.5,2.7,16.3,2.5,1.9,50.725494,Smiths Group plc,Industrials,Specialty Industrial Machinery,2026-11-28
-SN.L,GBP,USD,11.8,834.1,,0.75,,,,,2.5,21.463636,Smith & Nephew plc,Healthcare,Medical Devices,2026-11-28
-SPX.L,GBP,GBP,76.55,73.8,5.6,2.21,34.6,4.62,16.5,4.0,2.2,28.563433,Spirax Group plc,Industrials,Specialty Industrial Machinery,2026-11-28
-SSE.L,GBP,GBP,26.45,1212.9,32.1,1.0,26.5,2.05,12.9,-3.1,2.6,23.000002,SSE plc,Utilities,Utilities - Diversified,2026-11-28
-STAN.L,GBP,USD,19.51,2158.8,,2.11,,,,,2.7,11.148572,Standard Chartered PLC,Financial Services,Banks - Diversified,2026-11-28
-SDLF.L,GBP,GBP,8.96,1002.3,9.0,-0.44,-20.3,12.16,,-11.2,6.3,,Standard Life plc,Financial Services,Insurance - Life,2026-11-28
-STJ.L,GBP,GBP,10.8,494.6,5.3,1.07,10.1,3.61,,20.0,1.7,10.384616,St. James's Place plc,Financial Services,Asset Management,2026-11-28
-TSCO.L,GBP,GBP,5.44,6190.5,33.7,0.29,18.9,2.94,7.6,6.6,2.7,18.146667,Tesco PLC,Consumer Defensive,Grocery Stores,2026-11-28
-BBOX.L,GBP,GBP,1.44,2927.9,4.2,0.12,11.6,0.84,,7.4,5.7,14.439999,Tritax Big Box Ord,,,2026-11-28
-ULVR.L,GBP,EUR,50.4,2153.4,,4.4,,,,,3.2,13.658537,Unilever PLC,Consumer Defensive,Household & Personal Products,2026-11-28
-UU.L,GBP,GBP,15.76,742.9,11.7,0.79,20.0,5.22,12.7,-1.3,3.4,15.009524,United Utilities Group PLC,Utilities,Utilities - Regulated Water,2026-11-28
-VOD.L,GBP,EUR,1.04,23168.6,,-0.02,,,,,3.7,,Vodafone Group Public Limited Company,Communication Services,Telecom Services,2026-11-28
-WEIR.L,GBP,GBP,21.74,259.6,5.6,0.95,22.9,2.96,12.1,5.7,1.9,21.524752,Weir PLC,Industrials,Specialty Industrial Machinery,2026-11-28
-WTB.L,GBP,GBP,27.77,167.5,4.7,1.27,21.9,1.48,5.8,1.2,3.5,77.138885,Whitbread plc,Consumer Cyclical,Lodging,2026-11-28
-WPP.L,GBP,GBP,4.12,1078.5,4.4,-0.2,-20.7,1.75,7.2,12.1,3.6,,WPP plc,Communication Services,Advertising Agencies,2026-11-28
-BMW.DE,EUR,EUR,58.66,591.1,34.7,11.25,5.2,0.36,5.2,-7.9,7.5,5.7117815,Bayerische Motoren Werke Aktiengesellschaft,Consumer Cyclical,Auto Manufacturers,2026-11-28
-7203.T,JPY,JPY,3384.0,11736.0,39714.8,327.89,10.3,0.99,9.1,0.5,3.0,9.804433,Toyota Motor Corporation,Consumer Cyclical,Auto Manufacturers,2026-11-28
-RACE.MI,EUR,EUR,376.65,175.1,66.0,9.12,41.3,16.88,31.9,2.1,1.0,39.52256,Ferrari N.V.,Consumer Cyclical,Auto Manufacturers,2026-11-28
-PIRC.MI,EUR,EUR,6.3,1084.9,6.8,0.46,13.7,1.09,5.2,13.6,5.4,13.125001,Pirelli & C. S.p.A.,Consumer Cyclical,Auto Parts,2026-11-28
-1211.HK,HKD,CNY,59.0,3683.4,,8.86,,,,,0.7,15.206185,BYD Company Limited,Consumer Cyclical,Auto Manufacturers,2026-11-28
-000270.KS,KRW,KRW,94700.0,388.7,36805.7,19454.18,4.9,0.6,,11.0,7.2,,Kia Corporation,Consumer Cyclical,Auto Manufacturers,2026-11-28
-DCH,USD,USD,4.31,237.6,1.0,-0.08,-52.0,1.6,6.6,14.6,0.0,,Dauch Corporation,Consumer Cyclical,Auto Parts,2026-11-28
-ML.PA,EUR,EUR,31.19,713.3,22.2,2.33,13.4,1.23,5.2,8.0,4.4,3.0458987,Compagnie Générale des Établissements Michelin Société en commandite par actions,,,2026-11-28
-AML.L,GBP,GBP,0.3,1014.9,0.3,-0.49,-0.6,0.96,10.6,-88.2,,,Aston Martin Lagonda Global Holdings plc,Consumer Cyclical,Auto Manufacturers,2026-11-28
-TOASO.IS,TRY,TRY,255.25,500.0,127.6,16.71,15.3,2.13,9.5,-4.8,7.8,7.784385,Tofas Türk Otomobil Fabrikasi Anonim Sirketi,Consumer Cyclical,Auto Manufacturers,2026-11-28
-GM,USD,USD,85.2,843.5,71.9,3.77,22.6,1.18,9.8,2.5,0.8,18.643324,General Motors Company,Consumer Cyclical,Auto Manufacturers,2026-11-28
-AAPL,USD,USD,358.54,14532.2,5210.4,9.1,39.4,46.48,30.6,2.6,0.3,39.926506,Apple Inc.,Technology,Consumer Electronics,2026-11-28
-MSFT,USD,USD,492.85,7426.2,3660.0,18.01,27.4,8.27,17.7,1.8,0.8,25.72286,Microsoft Corporation,Technology,Software - Infrastructure,2026-11-28
-TXN,USD,USD,281.85,913.8,257.5,5.44,51.8,15.83,32.5,1.0,2.1,35.05597,Texas Instruments Incorporated,Technology,Semiconductors,2026-11-28
-ADBE,USD,USD,234.79,389.2,91.4,18.32,12.8,7.86,9.4,10.8,0.0,13.000554,Adobe Inc.,Technology,Software - Application,2026-11-28
-JNJ,USD,USD,275.51,2407.3,663.2,11.13,24.7,8.13,16.8,2.9,1.9,41.555054,Johnson & Johnson,Healthcare,Drug Manufacturers - General,2026-11-28
-UNH,USD,USD,351.41,896.0,314.9,13.46,26.1,3.35,16.0,5.1,2.6,19.764341,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,2026-11-28
-LLY,USD,USD,1392.38,890.7,1240.3,23.17,60.1,46.74,40.2,0.5,0.5,45.19247,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,2026-11-28
-MRK,USD,USD,141.32,2465.2,348.4,7.4,19.1,6.62,13.6,3.5,2.4,142.74748,"Merck & Co., Inc.",Healthcare,Drug Manufacturers - General,2026-11-28
-PG,USD,USD,172.86,2317.8,400.7,6.8,25.4,7.41,17.4,3.8,2.5,26.033133,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,2026-11-28
-KO,USD,USD,97.4,4301.9,419.0,3.05,32.0,13.03,24.3,1.3,2.2,28.731564,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28
-PEP,USD,USD,144.6,1362.7,197.1,6.05,23.9,9.66,15.3,3.9,4.0,18.097624,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28
-WMT,USD,USD,133.13,7958.1,1059.5,2.75,48.4,10.64,23.5,1.4,0.7,48.235508,Walmart Inc.,Consumer Defensive,Discount Stores,2026-11-28
-COST,USD,USD,1097.81,443.1,486.5,20.82,52.7,13.59,,1.9,3.3,52.881023,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,2026-11-28
-HD,USD,USD,362.15,997.9,361.4,14.19,25.5,28.2,16.5,3.5,2.6,25.149305,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,2026-11-28
-MCD,USD,USD,282.62,705.8,199.5,12.13,23.3,-111.44,16.3,3.6,2.6,22.430159,McDonald's Corporation,Consumer Cyclical,Restaurants,2026-11-28
-NKE,USD,USD,37.32,1203.9,44.9,2.58,14.5,3.02,9.9,4.9,4.4,17.942308,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,2026-11-28
-XOM,USD,USD,160.18,4079.2,653.4,7.07,22.7,2.52,10.0,3.6,2.6,16.479424,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,2026-11-28
-CVX,USD,USD,212.45,1951.3,414.5,6.3,33.7,2.22,10.8,4.0,3.4,15.598385,Chevron Corporation,Energy,Oil & Gas Integrated,2026-11-28
-CAT,USD,USD,561.74,457.6,257.0,19.41,28.9,12.06,20.3,2.9,1.1,21.334599,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,2026-11-28
-WM,USD,USD,246.49,397.6,98.0,6.81,36.2,9.81,16.8,2.9,1.5,32.432896,"Waste Management, Inc.",Industrials,Waste Management,2026-11-28
-UNP,USD,USD,297.89,594.3,177.0,12.01,24.8,9.59,16.0,3.1,1.9,23.272657,Union Pacific Corporation,Industrials,Railroads,2026-11-28
-DE,USD,USD,654.24,269.6,176.4,18.64,35.1,6.8,19.9,1.8,1.0,36.36687,Deere & Company,Industrials,Farm & Heavy Construction Machinery,2026-11-28
-NEE,USD,USD,84.95,2097.3,178.2,3.26,26.1,3.26,16.9,1.8,2.9,15.306305,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,2026-11-28
-DUK,USD,USD,131.91,779.7,102.9,6.3,20.9,1.98,11.3,-1.6,3.3,19.341642,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,2026-11-28
-LIN,USD,USD,532.61,459.1,244.5,15.03,35.4,6.39,20.3,2.1,1.2,35.365868,Linde plc,Basic Materials,Specialty Chemicals,2026-11-28
-VZ,USD,USD,47.54,4144.6,197.0,4.14,11.5,1.89,7.0,10.0,5.9,12.127551,Verizon Communications Inc.,Communication Services,Telecom Services,2026-11-28
-DIS,USD,USD,127.24,1708.0,217.3,5.8,22.0,1.95,11.7,4.9,1.2,22.600355,The Walt Disney Company,Communication Services,Entertainment,2026-11-28
-JPM,USD,USD,322.96,2655.6,857.7,20.97,15.4,2.37,,-17.2,1.9,13.285068,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,2026-11-28
-V,USD,USD,429.56,1724.5,740.8,13.52,31.8,20.51,24.8,3.0,0.6,34.866882,Visa Inc.,Financial Services,Credit Services,2026-11-28
-PLD,USD,USD,126.95,950.5,120.7,3.5,36.3,2.27,21.0,4.2,3.3,27.962555,"Prologis, Inc.",Real Estate,REIT - Industrial,2026-11-28
+ticker,Trading currency,Accounts currency,Share price,Shares (m),Market value (bn),"EPS, latest year","P/E, latest year (x)",P/B (x),EV/EBITDA (x),FCF yield (%),Dividend yield (%),Yahoo's own P/E (x),company_name,sector,industry,pulled_on,FX rate used,Market value currency,Estimated inputs,sector_source,in_screen
+AUTO.L,GBP,GBP,5.47,757.7,4.1,0.39,14.1,10.18,10.3,7.1,2.1,15.622857,Autotrader Group plc,Communication Services,Internet Content & Information,2026-11-28,1.0,GBP,False,Yahoo,True
+BAB.L,GBP,GBP,10.91,486.1,5.3,0.43,25.1,8.64,11.3,4.6,0.9,27.275,Babcock International Group PLC,Industrials,Engineering & Construction,2026-11-28,1.0,GBP,False,Yahoo,True
+BA.L,GBP,GBP,19.29,2922.3,56.4,0.71,27.3,4.78,14.2,4.1,2.0,27.557144,BAE Systems plc,Industrials,Aerospace & Defense,2026-11-28,1.0,GBP,False,Yahoo,True
+BATS.L,GBP,GBP,45.99,2146.8,98.7,3.58,12.9,2.06,9.2,5.7,5.3,15.804124,British American Tobacco p.l.c.,Consumer Defensive,Tobacco,2026-11-28,1.0,GBP,False,Yahoo,True
+BLND.L,GBP,GBP,4.41,1025.2,4.5,0.44,9.9,0.76,12.8,4.1,5.2,8.812,British Land Company PLC,Real Estate,REIT - Diversified,2026-11-28,1.0,GBP,False,Yahoo,True
+BT-A.L,GBP,GBP,2.04,9853.6,20.1,0.11,18.6,1.6,5.1,9.3,4.1,15.676925,BT Group plc,Communication Services,Telecom Services,2026-11-28,1.0,GBP,False,Yahoo,True
+BNZL.L,GBP,GBP,29.58,311.3,9.2,1.48,20.1,3.3,9.0,9.1,2.5,19.589403,Bunzl plc,Industrials,Specialty Business Services,2026-11-28,1.0,GBP,False,Yahoo,True
+BRBY.L,GBP,GBP,11.84,357.7,4.2,0.06,201.7,4.5,8.4,,0.0,78.933334,Burberry Group plc,Consumer Cyclical,Luxury Goods,2026-11-28,1.0,GBP,False,Yahoo,True
+CPG.L,USD,USD,36.29,1700.3,61.7,1.1,33.0,8.06,16.0,4.0,1.8,27.492424,Compass Group PLC,Consumer Cyclical,Restaurants,2026-11-28,1.0,USD,False,Yahoo,True
+CRDA.L,GBP,GBP,38.61,139.4,5.4,0.44,86.8,2.46,22.7,3.1,2.9,67.73685,Croda International Plc,Basic Materials,Specialty Chemicals,2026-11-28,1.0,GBP,False,Yahoo,True
+DCC.L,GBP,GBP,64.75,85.5,5.5,0.16,414.3,2.45,7.7,8.4,2.3,18.188202,DCC Energy plc,Energy,Oil & Gas Refining & Marketing,2026-11-28,1.0,GBP,False,Yahoo,True
+DPLM.L,GBP,GBP,66.7,134.1,8.9,1.38,48.4,9.04,25.2,2.8,0.9,34.921467,Diploma PLC,Industrials,Industrial Distribution,2026-11-28,1.0,GBP,False,Yahoo,True
+EZJ.L,GBP,GBP,6.9,747.5,5.2,0.66,10.4,1.47,3.6,12.1,1.9,12.777778,easyJet plc,Industrials,Airlines,2026-11-28,1.0,GBP,False,Yahoo,True
+GSK.L,GBP,GBP,19.43,4031.0,78.3,1.42,13.7,4.78,8.8,6.1,3.6,18.154203,GSK plc,Healthcare,Drug Manufacturers - General,2026-11-28,1.0,GBP,False,Yahoo,True
+HLN.L,GBP,GBP,3.58,8755.5,31.3,0.19,18.8,1.91,13.5,7.1,2.0,19.877775,Haleon plc,Healthcare,Drug Manufacturers - Specialty & Generic,2026-11-28,1.0,GBP,False,Yahoo,True
+HLMA.L,GBP,GBP,34.44,377.7,13.0,0.99,34.9,6.0,20.8,3.1,0.7,32.186913,Halma plc,Industrials,Conglomerates,2026-11-28,1.0,GBP,False,Yahoo,True
+IHG.L,USD,USD,175.25,145.0,25.4,5.23,33.5,-9.27,20.1,3.2,1.1,37.85097,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,2026-11-28,1.0,USD,False,Yahoo,True
+IMI.L,GBP,GBP,28.24,230.4,6.5,1.34,21.0,5.87,12.4,4.9,1.2,20.764706,IMI plc,Industrials,Specialty Industrial Machinery,2026-11-28,1.0,GBP,False,Yahoo,True
+IMB.L,GBP,GBP,34.95,743.9,26.0,2.78,12.6,5.39,7.8,12.2,4.7,14.502074,Imperial Brands PLC,Consumer Defensive,Tobacco,2026-11-28,1.0,GBP,False,Yahoo,True
+INF.L,GBP,GBP,8.57,1358.6,11.6,0.01,1058.5,2.06,26.9,6.6,2.6,50.411762,Informa plc,Communication Services,Publishing,2026-11-28,1.0,GBP,False,Yahoo,True
+ITRK.L,GBP,GBP,59.0,153.5,9.1,2.24,26.4,8.36,13.5,4.3,1.8,28.780489,Intertek Group plc,Industrials,Specialty Business Services,2026-11-28,1.0,GBP,False,Yahoo,True
+LAND.L,GBP,GBP,6.88,828.5,5.7,0.41,16.6,0.87,21.1,1.2,6.0,10.431818,Land Securities Group Plc,Real Estate,REIT - Diversified,2026-11-28,1.0,GBP,False,Yahoo,True
+LMP.L,GBP,GBP,1.87,2439.0,4.6,0.12,15.4,0.97,17.1,7.4,5.1,14.376924,LondonMetric Property Plc,Real Estate,REIT - Industrial,2026-11-28,1.0,GBP,False,Yahoo,True
+LSEG.L,GBP,GBP,104.7,477.3,50.0,2.62,40.0,2.53,12.9,3.4,1.5,37.66187,London Stock Exchange Group plc,Financial Services,Financial Data & Stock Exchanges,2026-11-28,1.0,GBP,False,Yahoo,True
+MKS.L,GBP,GBP,4.37,2069.1,9.0,0.13,34.8,2.96,7.1,6.1,1.0,0.343239,Marks and Spencer Group plc,Consumer Cyclical,Department Stores,2026-11-28,1.0,GBP,False,Yahoo,True
+MRO.L,GBP,GBP,4.99,1246.1,6.2,0.3,16.8,2.2,7.7,1.9,1.5,38.384617,Melrose Industries PLC,Industrials,Specialty Industrial Machinery,2026-11-28,1.0,GBP,False,Yahoo,True
+MTLN.L,EUR,EUR,41.3,142.1,5.9,2.21,18.7,1.95,12.2,-4.1,2.4,16.586346,Metlen Energy & Metals PLC,Utilities,Utilities - Diversified,2026-11-28,1.0,EUR,False,Yahoo,True
+NG.L,GBP,GBP,12.57,5027.0,63.2,0.64,19.5,1.61,13.5,-4.3,3.9,15.71875,National Grid plc,Utilities,Utilities - Regulated Electric,2026-11-28,1.0,GBP,False,Yahoo,True
+NXT.L,GBP,GBP,158.65,114.2,18.1,7.78,20.4,10.89,11.6,5.9,4.0,20.184477,NEXT plc,Consumer Cyclical,Apparel Retail,2026-11-28,1.0,GBP,False,Yahoo,True
+PSON.L,GBP,GBP,13.23,601.1,8.0,0.56,23.7,2.18,7.8,6.6,1.9,26.46,Pearson plc,Communication Services,Publishing,2026-11-28,1.0,GBP,False,Yahoo,True
+RKT.L,GBP,GBP,57.68,632.9,36.5,5.03,11.5,4.71,9.0,4.6,8.0,12.903804,Reckitt Benckiser Group plc,Consumer Defensive,Household & Personal Products,2026-11-28,1.0,GBP,False,Yahoo,True
+REL.L,GBP,GBP,31.0,1733.4,53.7,1.19,26.0,22.71,16.5,4.3,2.2,24.8,RELX PLC,Industrials,Specialty Business Services,2026-11-28,1.0,GBP,False,Yahoo,True
+RR.L,GBP,GBP,13.1,8169.7,107.0,0.71,18.3,39.26,13.2,3.3,0.8,36.38889,Rolls-Royce Holdings plc,Industrials,Aerospace & Defense,2026-11-28,1.0,GBP,False,Yahoo,True
+SGE.L,GBP,GBP,11.7,900.6,10.5,0.41,28.6,14.63,18.5,4.5,1.9,27.209301,The Sage Group plc,Technology,Software - Application,2026-11-28,1.0,GBP,False,Yahoo,True
+SGRO.L,GBP,GBP,9.19,1353.0,12.4,0.41,22.6,1.01,27.1,3.0,3.4,41.754543,SEGRO Plc,Real Estate,REIT - Industrial,2026-11-28,1.0,GBP,False,Yahoo,True
+SVT.L,GBP,GBP,32.68,302.1,9.9,1.23,26.6,5.36,14.1,-6.9,3.9,26.569105,Severn Trent PLC,Utilities,Utilities - Regulated Water,2026-11-28,1.0,GBP,False,Yahoo,True
+SMIN.L,GBP,GBP,25.87,269.1,7.0,7.32,3.5,2.7,16.3,2.5,1.9,50.725494,Smiths Group plc,Industrials,Specialty Industrial Machinery,2026-11-28,1.0,GBP,False,Yahoo,True
+SPX.L,GBP,GBP,76.55,73.8,5.6,2.21,34.6,4.62,16.5,4.0,2.2,28.563433,Spirax Group plc,Industrials,Specialty Industrial Machinery,2026-11-28,1.0,GBP,False,Yahoo,True
+SSE.L,GBP,GBP,26.45,1212.9,32.1,1.0,26.5,2.05,12.9,-3.1,2.6,23.000002,SSE plc,Utilities,Utilities - Diversified,2026-11-28,1.0,GBP,False,Yahoo,True
+TSCO.L,GBP,GBP,5.44,6190.5,33.7,0.29,18.9,2.94,7.6,6.6,2.7,18.146667,Tesco PLC,Consumer Defensive,Grocery Stores,2026-11-28,1.0,GBP,False,Yahoo,True
+UU.L,GBP,GBP,15.76,742.9,11.7,0.79,20.0,5.22,12.7,-1.3,3.4,15.009524,United Utilities Group PLC,Utilities,Utilities - Regulated Water,2026-11-28,1.0,GBP,False,Yahoo,True
+WEIR.L,GBP,GBP,21.74,259.6,5.6,0.95,22.9,2.96,12.1,5.7,1.9,21.524752,Weir PLC,Industrials,Specialty Industrial Machinery,2026-11-28,1.0,GBP,False,Yahoo,True
+WTB.L,GBP,GBP,27.77,167.5,4.7,1.27,21.9,1.48,5.8,1.2,3.5,77.138885,Whitbread plc,Consumer Cyclical,Lodging,2026-11-28,1.0,GBP,False,Yahoo,True
+WPP.L,GBP,GBP,4.12,1078.5,4.4,-0.2,-20.7,1.75,7.2,12.1,3.6,,WPP plc,Communication Services,Advertising Agencies,2026-11-28,1.0,GBP,False,Yahoo,True
+BMW.DE,EUR,EUR,58.66,591.1,34.7,11.25,5.2,0.36,5.2,-7.9,7.5,5.7117815,Bayerische Motoren Werke Aktiengesellschaft,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,EUR,False,Yahoo,True
+7203.T,JPY,JPY,3384.0,11736.0,39714.8,327.89,10.3,0.99,9.1,0.5,3.0,9.804433,Toyota Motor Corporation,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,JPY,False,Yahoo,True
+RACE.MI,EUR,EUR,376.65,175.1,66.0,9.12,41.3,16.88,31.9,2.1,1.0,39.52256,Ferrari N.V.,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,EUR,False,Yahoo,True
+PIRC.MI,EUR,EUR,6.3,1084.9,6.8,0.46,13.7,1.09,5.2,13.6,5.4,13.125001,Pirelli & C. S.p.A.,Consumer Cyclical,Auto Parts,2026-11-28,1.0,EUR,False,Yahoo,True
+DCH,USD,USD,4.31,237.6,1.0,-0.08,-52.0,1.6,6.6,14.6,0.0,,Dauch Corporation,Consumer Cyclical,Auto Parts,2026-11-28,1.0,USD,False,Yahoo,True
+ML.PA,EUR,EUR,31.19,713.3,22.2,2.33,13.4,1.23,5.2,8.0,4.4,3.0458987,Compagnie Générale des Établissements Michelin Société en commandite par actions,Consumer Cyclical,Auto Parts,2026-11-28,1.0,EUR,False,manual,True
+AML.L,GBP,GBP,0.3,1014.9,0.3,-0.49,-0.6,0.96,10.6,-88.2,,,Aston Martin Lagonda Global Holdings plc,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,GBP,False,Yahoo,True
+TOASO.IS,TRY,TRY,255.25,500.0,127.6,16.71,15.3,2.13,9.5,-4.8,7.8,7.784385,Tofas Türk Otomobil Fabrikasi Anonim Sirketi,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,TRY,False,Yahoo,True
+GM,USD,USD,85.2,843.5,71.9,3.77,22.6,1.18,9.8,2.5,0.8,18.643324,General Motors Company,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,USD,False,Yahoo,True
+AAPL,USD,USD,358.54,14532.2,5210.4,9.1,39.4,46.48,30.6,2.6,0.3,39.926506,Apple Inc.,Technology,Consumer Electronics,2026-11-28,1.0,USD,False,Yahoo,True
+MSFT,USD,USD,492.85,7426.2,3660.0,18.01,27.4,8.27,17.7,1.8,0.8,25.72286,Microsoft Corporation,Technology,Software - Infrastructure,2026-11-28,1.0,USD,False,Yahoo,True
+TXN,USD,USD,281.85,913.8,257.5,5.44,51.8,15.83,32.5,1.0,2.1,35.05597,Texas Instruments Incorporated,Technology,Semiconductors,2026-11-28,1.0,USD,False,Yahoo,True
+ADBE,USD,USD,234.79,389.2,91.4,18.32,12.8,7.86,9.4,10.8,0.0,13.000554,Adobe Inc.,Technology,Software - Application,2026-11-28,1.0,USD,False,Yahoo,True
+JNJ,USD,USD,275.51,2407.3,663.2,11.13,24.7,8.13,16.8,2.9,1.9,41.555054,Johnson & Johnson,Healthcare,Drug Manufacturers - General,2026-11-28,1.0,USD,False,Yahoo,True
+UNH,USD,USD,351.41,896.0,314.9,13.46,26.1,3.35,16.0,5.1,2.6,19.764341,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,2026-11-28,1.0,USD,False,Yahoo,True
+LLY,USD,USD,1392.38,890.7,1240.3,23.17,60.1,46.74,40.2,0.5,0.5,45.19247,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,2026-11-28,1.0,USD,False,Yahoo,True
+MRK,USD,USD,141.32,2465.2,348.4,7.4,19.1,6.62,13.6,3.5,2.4,142.74748,"Merck & Co., Inc.",Healthcare,Drug Manufacturers - General,2026-11-28,1.0,USD,False,Yahoo,True
+PG,USD,USD,172.86,2317.8,400.7,6.8,25.4,7.41,17.4,3.8,2.5,26.033133,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,2026-11-28,1.0,USD,False,Yahoo,True
+KO,USD,USD,97.4,4301.9,419.0,3.05,32.0,13.03,24.3,1.3,2.2,28.731564,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28,1.0,USD,False,Yahoo,True
+PEP,USD,USD,144.6,1362.7,197.1,6.05,23.9,9.66,15.3,3.9,4.0,18.097624,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28,1.0,USD,False,Yahoo,True
+WMT,USD,USD,133.13,7958.1,1059.5,2.75,48.4,10.64,23.5,1.4,0.7,48.235508,Walmart Inc.,Consumer Defensive,Discount Stores,2026-11-28,1.0,USD,False,Yahoo,True
+HD,USD,USD,362.15,997.9,361.4,14.19,25.5,28.2,16.5,3.5,2.6,25.149305,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,2026-11-28,1.0,USD,False,Yahoo,True
+MCD,USD,USD,282.62,705.8,199.5,12.13,23.3,-111.44,16.3,3.6,2.6,22.430159,McDonald's Corporation,Consumer Cyclical,Restaurants,2026-11-28,1.0,USD,False,Yahoo,True
+NKE,USD,USD,37.32,1203.9,44.9,2.58,14.5,3.02,9.9,4.9,4.4,17.942308,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,2026-11-28,1.0,USD,False,Yahoo,True
+XOM,USD,USD,160.18,4079.2,653.4,7.07,22.7,2.52,10.0,3.6,2.6,16.479424,ExxonMobil Holdings Corporation,Energy,Oil & Gas Integrated,2026-11-28,1.0,USD,False,Yahoo,True
+CVX,USD,USD,212.45,1951.3,414.5,6.3,33.7,2.22,10.8,4.0,3.4,15.598385,Chevron Corporation,Energy,Oil & Gas Integrated,2026-11-28,1.0,USD,False,Yahoo,True
+CAT,USD,USD,561.74,457.6,257.0,19.41,28.9,12.06,20.3,2.9,1.1,21.334599,Caterpillar Inc.,Industrials,Farm & Heavy Construction Machinery,2026-11-28,1.0,USD,False,Yahoo,True
+WM,USD,USD,246.49,397.6,98.0,6.81,36.2,9.81,16.8,2.9,1.5,32.432896,"Waste Management, Inc.",Industrials,Waste Management,2026-11-28,1.0,USD,False,Yahoo,True
+UNP,USD,USD,297.89,594.3,177.0,12.01,24.8,9.59,16.0,3.1,1.9,23.272657,Union Pacific Corporation,Industrials,Railroads,2026-11-28,1.0,USD,False,Yahoo,True
+DE,USD,USD,654.24,269.6,176.4,18.64,35.1,6.8,19.9,1.8,1.0,36.36687,Deere & Company,Industrials,Farm & Heavy Construction Machinery,2026-11-28,1.0,USD,False,Yahoo,True
+NEE,USD,USD,84.95,2097.3,178.2,3.26,26.1,3.26,16.9,1.8,2.9,15.306305,"NextEra Energy, Inc.",Utilities,Utilities - Regulated Electric,2026-11-28,1.0,USD,False,Yahoo,True
+DUK,USD,USD,131.91,779.7,102.9,6.3,20.9,1.98,11.3,-1.6,3.3,19.341642,Duke Energy Corporation,Utilities,Utilities - Regulated Electric,2026-11-28,1.0,USD,False,Yahoo,True
+LIN,USD,USD,532.61,459.1,244.5,15.03,35.4,6.39,20.3,2.1,1.2,35.365868,Linde plc,Basic Materials,Specialty Chemicals,2026-11-28,1.0,USD,False,Yahoo,True
+VZ,USD,USD,47.54,4144.6,197.0,4.14,11.5,1.89,7.0,10.0,5.9,12.127551,Verizon Communications Inc.,Communication Services,Telecom Services,2026-11-28,1.0,USD,False,Yahoo,True
+DIS,USD,USD,127.24,1708.0,217.3,5.8,22.0,1.95,11.7,4.9,1.2,22.600355,The Walt Disney Company,Communication Services,Entertainment,2026-11-28,1.0,USD,False,Yahoo,True
+V,USD,USD,429.56,1724.5,740.8,13.52,31.8,20.51,24.8,3.0,0.6,34.866882,Visa Inc.,Financial Services,Credit Services,2026-11-28,1.0,USD,False,Yahoo,True
+PLD,USD,USD,126.95,950.5,120.7,3.5,36.3,2.27,21.0,4.2,3.3,27.962555,"Prologis, Inc.",Real Estate,REIT - Industrial,2026-11-28,1.0,USD,False,Yahoo,True
+000270.KS,KRW,KRW,94700.0,388.7,36805.7,19454.18,4.9,0.6,2.0,11.0,7.2,,Kia Corporation,Consumer Cyclical,Auto Manufacturers,2026-11-28,1.0,KRW,True,Yahoo,True
+1211.HK,HKD,CNY,59.0,3683.4,184.4,8.86,5.7,0.75,1.8,-53.0,0.7,15.206185,BYD Company Limited,Consumer Cyclical,Auto Manufacturers,2026-11-28,0.8485,CNY,False,Yahoo,True
+AAF.L,GBP,USD,2.78,3612.2,13.2,0.19,19.4,4.18,4.5,17.6,2.0,18.519999,Airtel Africa Plc,Communication Services,Telecom Services,2026-11-28,1.3107,USD,False,Yahoo,True
+AAL.L,GBP,USD,33.33,1071.5,46.8,-3.49,-12.5,2.6,13.6,4.6,0.9,,Anglo American plc,Basic Materials,Other Industrial Metals & Mining,2026-11-28,1.3107,USD,False,Yahoo,True
+ABDN.L,GBP,GBP,2.24,1790.9,4.0,0.22,10.3,0.78,,10.1,6.5,10.647619,Aberdeen Group Plc,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+ABF.L,GBP,GBP,20.17,699.6,14.1,1.33,15.2,1.22,6.5,8.8,3.1,15.280302,Associated British Foods plc,Consumer Defensive,Packaged Foods,2026-11-28,1.0,GBP,True,Yahoo,True
+ADM.L,GBP,GBP,39.26,299.8,11.8,2.48,15.8,8.15,,3.1,4.1,18.009172,Admiral Group plc,Financial Services,Insurance - Property & Casualty,2026-11-28,1.0,GBP,True,Yahoo,True
+ALW.L,GBP,GBP,13.29,361.8,4.8,0.62,21.4,0.94,,1.3,2.2,18.78948,Alliance Witan Ord,Investment trust,,2026-11-28,1.0,GBP,True,Yahoo,False
+ANTO.L,GBP,USD,27.07,985.9,35.0,1.35,26.3,3.37,7.5,-1.8,2.2,21.656,Antofagasta plc,Basic Materials,Copper,2026-11-28,1.3107,USD,False,Yahoo,True
+AV.L,GBP,GBP,7.47,2991.1,22.4,0.26,29.1,2.09,,-12.3,5.4,43.964706,Aviva plc,Financial Services,Insurance - Diversified,2026-11-28,1.0,GBP,True,Yahoo,True
+AZN.L,GBP,USD,139.64,1550.9,283.9,6.59,27.8,5.83,15.7,3.1,1.7,26.198875,AstraZeneca PLC,Healthcare,Drug Manufacturers - General,2026-11-28,1.3107,USD,False,Yahoo,True
+BARC.L,GBP,GBP,4.11,13262.2,54.5,0.47,8.8,0.7,,31.0,2.8,8.221,Barclays PLC,Financial Services,Banks - Diversified,2026-11-28,1.0,GBP,True,Yahoo,True
+BBOX.L,GBP,GBP,1.44,2927.9,4.2,0.12,11.6,0.84,,7.4,5.7,14.439999,Tritax Big Box Ord,Real Estate,REIT - Industrial,2026-11-28,1.0,GBP,True,manual,True
+BBY.L,GBP,GBP,9.0,465.0,4.2,0.57,15.9,3.66,7.4,14.5,1.6,17.307693,Balfour Beatty plc,Industrials,Engineering & Construction,2026-11-28,1.0,GBP,True,Yahoo,True
+BGEO.L,GBP,GEL,121.8,42.9,17.8,50.35,8.2,2.11,,10.4,2.6,7.7629066,Lion Finance Group PLC,Financial Services,Banks - Regional,2026-11-28,3.3984,GEL,True,Yahoo,True
+BP.L,GBP,USD,5.52,15453.9,111.7,0.0,2069.1,2.11,4.3,10.1,4.6,22.064,BP p.l.c.,Energy,Oil & Gas Integrated,2026-11-28,1.3107,USD,False,Yahoo,True
+BTRW.L,GBP,GBP,3.11,1348.3,4.2,0.18,17.2,0.54,7.1,10.1,1.9,18.282352,Barratt Redrow plc,Consumer Cyclical,Residential Construction,2026-11-28,1.0,GBP,True,Yahoo,True
+CCC.L,GBP,GBP,43.5,104.9,4.6,1.46,29.7,5.08,12.2,5.6,1.8,22.42268,Computacenter plc,Technology,Information Technology Services,2026-11-28,1.0,GBP,True,Yahoo,True
+CCEP.L,GBP,EUR,89.55,438.5,46.9,4.43,24.2,5.99,14.9,4.3,2.1,23.199484,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28,1.1948,EUR,False,Yahoo,True
+CCH.L,GBP,EUR,43.02,385.5,19.8,2.44,21.1,5.15,11.2,3.8,2.3,18.07563,Coca-Cola HBC AG,Consumer Defensive,Beverages - Non-Alcoholic,2026-11-28,1.1948,EUR,False,Yahoo,True
+CNA.L,GBP,GBP,1.49,4529.2,6.7,-0.02,-93.6,2.18,6.9,2.1,3.8,9.92,Centrica plc,Utilities,Utilities - Independent Power Producers,2026-11-28,1.0,GBP,True,Yahoo,True
+COST,USD,USD,1097.81,443.1,486.5,20.82,52.7,13.59,31.5,1.9,3.3,52.881023,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,2026-11-28,1.0,USD,True,Yahoo,True
+CTEC.L,GBP,USD,2.76,1905.3,6.9,0.09,39.3,4.53,15.9,4.1,2.0,55.12,Convatec Group PLC,Healthcare,Medical Instruments & Supplies,2026-11-28,1.3107,USD,False,Yahoo,True
+DGE.L,GBP,USD,19.37,2227.6,56.6,0.78,32.6,5.2,12.5,5.6,2.0,33.396553,Diageo plc,Consumer Defensive,Beverages - Wineries & Distilleries,2026-11-28,1.3107,USD,False,Yahoo,True
+EDV.L,GBP,USD,34.24,240.6,10.8,2.82,15.9,3.56,5.3,10.5,4.0,12.77612,Endeavour Mining plc,Basic Materials,Gold,2026-11-28,1.3107,USD,False,Yahoo,True
+EXPN.L,GBP,USD,30.89,876.1,35.5,1.71,23.6,6.4,13.3,4.3,1.7,24.132812,Experian plc,Industrials,Consulting Services,2026-11-28,1.3107,USD,False,Yahoo,True
+FCIT.L,GBP,GBP,3.29,1849.1,6.1,0.36,9.2,0.99,,1.0,1.3,4.3342104,F&C Investment Trust Ord,Investment trust,,2026-11-28,1.0,GBP,True,Yahoo,False
+FRES.L,GBP,USD,22.95,736.9,22.2,1.88,16.0,4.78,8.6,8.5,4.9,9.935065,Fresnillo plc,Basic Materials,Other Precious Metals & Mining,2026-11-28,1.3107,USD,False,Yahoo,True
+GAW.L,GBP,GBP,162.0,33.1,5.4,6.23,26.0,15.99,16.2,4.1,3.5,26.00321,Games Workshop Group PLC,Consumer Cyclical,Leisure,2026-11-28,1.0,GBP,True,Yahoo,True
+GLEN.L,GBP,USD,4.66,11689.4,71.4,0.03,196.6,1.84,10.5,-0.4,2.7,13.701471,Glencore plc,Basic Materials,Other Industrial Metals & Mining,2026-11-28,1.3107,USD,False,Yahoo,True
+HSBA.L,GBP,USD,12.69,17081.6,284.1,1.24,13.5,1.43,,8.8,4.4,11.129826,HSBC Holdings plc,Financial Services,Banks - Diversified,2026-11-28,1.3107,USD,True,Yahoo,True
+HSX.L,GBP,USD,19.68,313.8,8.1,1.93,13.4,2.05,,0.3,2.0,13.957447,Hiscox Ltd,Financial Services,Insurance - Property & Casualty,2026-11-28,1.3107,USD,True,Yahoo,True
+HWDN.L,GBP,GBP,8.24,540.6,4.5,0.5,16.7,3.74,8.9,7.4,2.7,16.82653,Howden Joinery Group Plc,Consumer Cyclical,"Furnishings, Fixtures & Appliances",2026-11-28,1.0,GBP,True,Yahoo,True
+IAG.L,GBP,EUR,4.45,4320.8,23.0,0.77,6.9,3.03,3.0,13.7,0.9,7.9428573,International Consolidated Airlines Group S.A.,Industrials,Airlines,2026-11-28,1.1948,EUR,False,Yahoo,True
+ICG.L,GBP,GBP,18.38,270.6,5.0,1.77,10.4,1.84,,16.9,4.7,12.853147,ICG plc,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+IGG.L,GBP,GBP,9.8,329.6,3.2,1.15,8.5,1.75,,15.0,4.3,9.333334,IG Group Holdings plc,Financial Services,Capital Markets,2026-11-28,1.0,GBP,True,Yahoo,True
+III.L,GBP,GBP,28.14,1011.8,28.5,5.23,5.4,0.92,,3.5,3.2,7.9267607,3i Group Ord,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+INVP.L,GBP,GBP,5.66,626.6,3.5,1.05,5.4,0.58,,-10.5,6.8,7.2500005,Investec Group,Financial Services,Capital Markets,2026-11-28,1.0,GBP,True,Yahoo,True
+ITH.L,GBP,USD,2.37,1650.6,5.1,-0.05,-61.0,1.99,3.5,16.8,8.6,19.75,Ithaca Energy plc,Energy,Oil & Gas E&P,2026-11-28,1.3107,USD,False,Yahoo,True
+JD.L,GBP,GBP,0.87,4666.8,4.0,0.09,9.3,1.35,3.8,23.6,1.5,7.8854547,JD Sports Fashion Plc,Consumer Cyclical,Apparel Retail,2026-11-28,1.0,GBP,True,Yahoo,True
+JPM,USD,USD,322.96,2655.6,857.7,20.97,15.4,2.37,,-17.2,1.9,13.285068,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,2026-11-28,1.0,USD,True,Yahoo,True
+KGF.L,GBP,GBP,3.75,1608.7,6.0,0.15,24.6,0.98,6.8,17.1,3.3,20.849998,Kingfisher plc,Consumer Cyclical,Home Improvement Retail,2026-11-28,1.0,GBP,True,Yahoo,True
+LGEN.L,GBP,GBP,2.99,5295.7,15.8,0.11,27.7,6.94,,28.4,7.3,27.19091,Legal & General Group Plc,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+LLOY.L,GBP,GBP,0.97,56854.4,55.2,0.07,13.2,1.16,,-1.1,4.1,9.709999,Lloyds Banking Group plc,Financial Services,Banks - Regional,2026-11-28,1.0,GBP,True,Yahoo,True
+MNG.L,GBP,GBP,3.17,2382.5,7.6,0.13,25.0,2.41,,10.3,6.5,,M&G plc,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+NWG.L,GBP,GBP,6.0,7890.2,47.3,0.69,8.6,1.11,,12.2,5.8,8.108108,NatWest Group plc,Financial Services,Banks - Regional,2026-11-28,1.0,GBP,True,Yahoo,True
+PCT.L,GBP,GBP,5.35,1099.1,5.9,3.41,1.6,0.8,,10.9,,1.6212121,Polar Capital Technology Ord,Investment trust,,2026-11-28,1.0,GBP,True,Yahoo,False
+PRU.L,GBP,USD,9.73,2433.2,31.0,1.63,7.8,1.54,,7.6,2.1,9.093457,Prudential plc,Financial Services,Insurance - Life,2026-11-28,1.3107,USD,True,Yahoo,True
+PSH.L,GBP,USD,39.34,174.3,9.0,14.49,3.6,0.6,,-0.3,1.4,,"Pershing Square Holdings, Ltd.",Investment trust,Asset Management,2026-11-28,1.3107,USD,True,Yahoo,False
+RIO.L,GBP,USD,58.0,1254.7,95.4,7.94,9.6,1.53,4.8,4.7,6.0,10.545455,Rio Tinto Group,Basic Materials,Other Industrial Metals & Mining,2026-11-28,1.3107,USD,False,Yahoo,True
+RTO.L,GBP,USD,3.85,2507.9,12.6,0.19,26.9,2.3,13.2,5.6,2.4,42.72222,Rentokil Initial plc,Industrials,Specialty Business Services,2026-11-28,1.3107,USD,False,Yahoo,True
+SBRY.L,GBP,GBP,3.41,2171.1,7.4,0.18,18.8,1.2,5.9,12.5,4.0,17.936842,J Sainsbury plc,Consumer Defensive,Grocery Stores,2026-11-28,1.0,GBP,True,Yahoo,True
+SDLF.L,GBP,GBP,8.96,1002.3,9.0,-0.44,-20.3,12.16,,-11.2,6.3,,Standard Life plc,Financial Services,Insurance - Life,2026-11-28,1.0,GBP,True,Yahoo,True
+SHEL.L,GBP,USD,36.43,5632.7,269.0,3.17,15.1,1.54,5.0,8.9,3.2,8.472093,Shell plc,Energy,Oil & Gas Integrated,2026-11-28,1.3107,USD,False,Yahoo,True
+SMT.L,GBP,GBP,14.6,1029.7,15.0,3.01,4.8,1.09,,-0.5,0.3,3.3106577,Scottish Mortgage Ord,Investment trust,,2026-11-28,1.0,GBP,True,Yahoo,False
+SN.L,GBP,USD,11.8,834.1,12.9,0.75,20.6,2.44,10.1,6.6,2.5,21.463636,Smith & Nephew plc,Healthcare,Medical Devices,2026-11-28,1.3107,USD,False,Yahoo,True
+STAN.L,GBP,USD,19.51,2158.8,55.2,2.11,12.1,1.02,,64.3,2.7,11.148572,Standard Chartered PLC,Financial Services,Banks - Diversified,2026-11-28,1.3107,USD,True,Yahoo,True
+STJ.L,GBP,GBP,10.8,494.6,5.3,1.07,10.1,3.61,,20.0,1.7,10.384616,St. James's Place plc,Financial Services,Asset Management,2026-11-28,1.0,GBP,True,Yahoo,True
+ULVR.L,GBP,EUR,50.4,2153.4,129.7,4.4,13.7,8.35,13.6,5.2,3.2,13.658537,Unilever PLC,Consumer Defensive,Household & Personal Products,2026-11-28,1.1948,EUR,False,Yahoo,True
+VOD.L,GBP,EUR,1.04,23168.6,28.8,-0.02,-72.5,0.57,3.7,24.2,3.7,,Vodafone Group Public Limited Company,Communication Services,Telecom Services,2026-11-28,1.1948,EUR,False,Yahoo,True
