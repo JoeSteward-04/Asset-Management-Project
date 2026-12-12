@@ -33,3 +33,9 @@ Small sectors were merged: Technology with Communication Services, Energy with B
 - Whether to exclude 3i (an investment company whose earnings reflect changes in the value of its holdings).
 - Whether to score real estate on a separate recipe.
 - Whether to measure leverage with net debt to EBITDA instead of debt to equity.
+**Found in the sanity check (Week 6):**
+- Three of the top 10 were artefacts: 3i (an investment company) and two property companies (British Land, LondonMetric), whose profits include revaluation gains.
+- Companies with captive finance arms (Deere, and probably GM, Toyota, Caterpillar and BMW) look low quality because group debt is high.
+- The screen has no growth factor, so high-quality expensive growers (Eli Lilly, Coca-Cola) rank low.
+- Quadrant counts are roughly equal by construction, because scores are percentiles within groups.
+- Estimated inputs (Kia, Balfour Beatty) need checking before any of these names is taken seriously.
